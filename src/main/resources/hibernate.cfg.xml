@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <!-- PostgreSQL Connection -->
+        <property name="connection.driver_class">
+            org.postgresql.Driver
+        </property>
+
+        <property name="connection.url">
+            jdbc:postgresql://ep-sweet-hill-bhzhua98-pooler.c-10.eu-central-1.aws.neon.tech/neondb?sslmode=require&amp;channel_binding=require
+        </property>
+
+        <property name="connection.username">
+            neondb_owner
+        </property>
+
+        <property name="connection.password">
+            npg_ICiBa0Yx8ZHs
+        </property>
+
+        <!-- PostgreSQL SQL Dialect -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.PostgreSQLDialect
+        </property>
+
+        <!-- Database Schema Generation -->
+        <property name="hibernate.hbm2ddl.auto">
+            none
+        </property>
+
+        <!-- SQL Logging -->
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <property name="hibernate.format_sql">
+            true
+        </property>
+        
+<mapping class="com.university.medicine.entity.Supplier"/>
+<mapping class="com.university.medicine.entity.Manufacturer"/>
+<mapping class="com.university.medicine.entity.Category"/>
+<mapping class="com.university.medicine.entity.Medicine"/>
+<mapping class="com.university.medicine.entity.Supplies"/>
+
+<mapping class="com.university.medicine.entity.Customer"/>
+<mapping class="com.university.medicine.entity.CustomerPhone"/>
+<mapping class="com.university.medicine.entity.Cart"/>
+<mapping class="com.university.medicine.entity.CartItem"/>
+<mapping class="com.university.medicine.entity.Orders"/>
+<mapping class="com.university.medicine.entity.OrderItem"/>
+<mapping class="com.university.medicine.entity.Prescription"/>
+
+
+    </session-factory>
+
+</hibernate-configuration>

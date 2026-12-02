@@ -1,0 +1,14 @@
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/Medicine.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Cart.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/CartItem.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Category.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Customer.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/CustomerPhone.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Manufacturer.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Medicine.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/OrderItem.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Orders.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Prescription.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Supplier.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/entity/Supplies.java
+/Users/mohammad/NetBeansProjects/Medicine/src/main/java/com/university/medicine/util/HibernateUtil.java

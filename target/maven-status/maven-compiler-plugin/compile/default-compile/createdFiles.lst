@@ -1,0 +1,14 @@
+com/university/medicine/Medicine.class
+com/university/medicine/util/HibernateUtil.class
+com/university/medicine/entity/CustomerPhone.class
+com/university/medicine/entity/Prescription.class
+com/university/medicine/entity/Cart.class
+com/university/medicine/entity/Supplier.class
+com/university/medicine/entity/OrderItem.class
+com/university/medicine/entity/Supplies.class
+com/university/medicine/entity/Customer.class
+com/university/medicine/entity/Medicine.class
+com/university/medicine/entity/Manufacturer.class
+com/university/medicine/entity/CartItem.class
+com/university/medicine/entity/Orders.class
+com/university/medicine/entity/Category.class
