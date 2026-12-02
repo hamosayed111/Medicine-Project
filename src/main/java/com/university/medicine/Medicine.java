@@ -1,41 +1,69 @@
-
 package com.university.medicine;
 
 import com.university.medicine.util.HibernateUtil;
+
 import org.hibernate.Session;
-import org.hibernate.Transaction;
+
+import java.sql.Connection;
 
 public class Medicine {
 
     public static void main(String[] args) {
 
-        Transaction transaction = null;
+        try {
 
-        try (Session session = HibernateUtil.getSessionFactory().openSession()) {
+            Session session = HibernateUtil
+                    .getSessionFactory()
+                    .openSession();
 
-            transaction = session.beginTransaction();
+            try {
 
-            // Insert a temporary manufacturer into Neon
-            session.createNativeMutationQuery(
-                "INSERT INTO manufacturer (name, country) " +
-                "VALUES ('JAVA_NEON_CONNECTION_TEST', 'Test Country')"
-            ).executeUpdate();
+                session.doWork((Connection connection) -> {
 
-            transaction.commit();
+                    System.out.println(
+                            "================================"
+                    );
 
-            System.out.println("SUCCESS: Java connected to Neon!");
-            System.out.println("Temporary record inserted successfully.");
+                    System.out.println(
+                            "DATABASE CONNECTION SUCCESSFUL!"
+                    );
 
-        } catch (Exception e) {
+                    System.out.println(
+                            "================================"
+                    );
 
-            if (transaction != null && transaction.isActive()) {
-                transaction.rollback();
+                    System.out.println(
+                            "Database: "
+                            + connection.getCatalog()
+                    );
+
+                    System.out.println(
+                            "Username: "
+                            + connection.getMetaData().getUserName()
+                    );
+
+                    System.out.println(
+                            "PostgreSQL Version: "
+                            + connection.getMetaData()
+                                    .getDatabaseProductVersion()
+                    );
+                });
+
+            } finally {
+
+                session.close();
             }
 
-            System.out.println("FAILED: Could not insert into Neon.");
-            e.printStackTrace();
+        } catch (Exception exception) {
+
+            System.err.println(
+                    "DATABASE CONNECTION FAILED!"
+            );
+
+            exception.printStackTrace();
 
         } finally {
+
             HibernateUtil.shutdown();
         }
     }
